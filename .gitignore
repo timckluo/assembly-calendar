@@ -1,0 +1,5 @@
+/calendar
+*.o
+__pycache__/
+*.py[cod]
+/backups/
